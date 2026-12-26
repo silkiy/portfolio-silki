@@ -8,25 +8,20 @@ export default function manifest(): MetadataRoute.Manifest {
       "Official portfolio of Wildan Silki Sawabiqil Abroor - Professional Software Engineer & Web3 Specialist.",
     start_url: "/",
     display: "standalone",
-    background_color: "#0a0a0a",
-    theme_color: "#0a0a0a",
+    background_color: "#f4f5f1",
+    theme_color: "#f4f5f1",
     icons: [
       {
-        src: "/logo/wildan-silki-logo.png",
-        sizes: "512x512",
-        type: "image/png",
-        purpose: "any",
-      },
-      {
-        src: "/logo/wildan-silki-logo-192.png",
-        sizes: "192x192",
-        type: "image/png",
+        src: "/logo/ws-monogram.svg",
+        sizes: "any",
+        type: "image/svg+xml",
         purpose: "any",
       },
       {
         src: "/apple-icon",
         sizes: "180x180",
         type: "image/png",
+        purpose: "any",
       },
       {
         src: "/icon",
