@@ -1,24 +1,18 @@
-"use client";
-import React from "react";
-import Hero from "./Hero/Hero";
-import Resume from "./Resume/Resume";
-import Projects from "./Projects/projects";
-import Skills from "./Skills/Skills";
-import GithubTelemetry from "./GithubTelemetry/GithubTelemetry";
-import Contact from "./Contact/Contact";
+import SignatureHero from "@/components/Portfolio/SignatureHero";
+import SelectedWork from "@/components/Portfolio/SelectedWork";
+import Profile from "@/components/Portfolio/Profile";
+import Journal from "@/components/Portfolio/Journal";
+import Contact from "@/components/Portfolio/Contact";
 
-const Home = () => {
-
+export default function Home() {
   return (
-    <div className="overflow-x-hidden w-full">
-      <Hero />
-      <Resume />
-      <Projects />
-      <Skills />
-      <GithubTelemetry />
+    <>
+      <SignatureHero>
+        <Profile />
+        <SelectedWork />
+      </SignatureHero>
+      <Journal />
       <Contact />
-    </div>
+    </>
   );
-};
-
-export default Home;
+}
