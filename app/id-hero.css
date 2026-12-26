@@ -1,0 +1,335 @@
+.id-hero {
+  position: relative;
+  overflow: clip;
+}
+.id-hero-layout {
+  min-height: 100svh;
+  padding-top: calc(var(--header-height) + 2rem);
+  padding-bottom: 1.5rem;
+  display: grid;
+  grid-template-columns: 39% minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  align-items: center;
+  column-gap: 1%;
+}
+.id-hero-copy {
+  position: relative;
+  z-index: 3;
+  padding-block: 2rem;
+}
+.id-hero-copy h1 {
+  font-size: clamp(3.5rem, 6.7vw, 7rem);
+  line-height: 1.02;
+  font-weight: 600;
+  letter-spacing: -0.075em;
+}
+.id-hero-copy h1 > span {
+  color: var(--blue);
+}
+.id-hero-copy p {
+  margin-top: 2rem;
+  font-size: clamp(0.9375rem, 1.4vw, 1.25rem);
+  line-height: 1.65;
+  letter-spacing: -0.025em;
+  max-width: 28rem;
+}
+.id-hero-links {
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  font-size: 0.8125rem;
+}
+.id-primary {
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.25rem;
+  min-height: 48px;
+  background: var(--blue);
+  color: var(--paper);
+  padding: 0.875rem 1.25rem;
+  border: 1px solid var(--blue);
+}
+.id-primary:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+.id-work-link {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.id-work-link:hover {
+  color: var(--blue);
+}
+.id-hero-art {
+  position: relative;
+  height: clamp(34rem, 72svh, 48rem);
+  min-width: 0;
+  isolation: isolate;
+}
+.collage-project {
+  display: block;
+  position: absolute;
+  background: var(--paper);
+  padding: 0.5rem;
+  box-shadow: 0 0.6rem 1rem -0.6rem #20232045;
+  border: 1px solid #d5d8cf;
+  transition: transform 250ms ease;
+}
+.collage-project img {
+  width: 100%;
+  height: auto;
+}
+.collage-project > span {
+  display: block;
+  font-size: 0.6875rem;
+  padding: 0.55rem 0.25rem 0.15rem;
+  color: var(--ink);
+}
+.collage-tani {
+  width: 68%;
+  top: 5%;
+  left: 0;
+  transform: rotate(-7deg);
+  z-index: 1;
+}
+.collage-resolume {
+  width: 71%;
+  bottom: 3%;
+  left: -4%;
+  transform: rotate(-8deg);
+  z-index: 3;
+}
+.collage-blayu {
+  width: 40%;
+  right: -2%;
+  bottom: 15%;
+  transform: rotate(6deg);
+  z-index: 2;
+}
+.collage-blayu-crop {
+  position: relative;
+  aspect-ratio: 430 / 520;
+  overflow: hidden;
+  background: #fff;
+}
+.collage-blayu-crop img {
+  position: absolute;
+  max-width: none;
+  width: 595.35%;
+  top: -142.69%;
+  left: -131.4%;
+}
+.id-card-stage {
+  position: absolute;
+  z-index: 4;
+  width: 67%;
+  height: 100%;
+  left: 27%;
+  top: -3%;
+  cursor: grab;
+  touch-action: pan-y;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.id-card-stage.is-dragging {
+  cursor: grabbing;
+}
+.id-card-stage[data-paused="true"] {
+  cursor: default;
+}
+.id-card-stage canvas {
+  filter: drop-shadow(0 14px 12px #20232040);
+}
+.id-card-stage > div[aria-hidden] {
+  pointer-events: none !important;
+}
+.id-card-fallback.signature-fallback {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  inset: 0;
+  pointer-events: none;
+  transform: rotate(7deg);
+  transition: opacity 200ms;
+}
+.id-card-fallback.is-hidden {
+  opacity: 0;
+}
+.fallback-strap {
+  width: 22%;
+  height: 20%;
+  border: clamp(8px, 1.5vw, 22px) solid var(--blue);
+  border-bottom: 0;
+  border-radius: 50% 50% 0 0;
+  margin-bottom: -5%;
+  transform: rotate(10deg);
+}
+.fallback-card {
+  position: relative;
+  background: var(--paper);
+  border: 8px solid #20252b;
+  border-left: 22px solid var(--blue);
+  border-radius: 12px;
+  width: 75%;
+  padding: 10px;
+  box-shadow: 0 12px 25px -18px #000;
+  color: var(--ink);
+}
+.fallback-card > svg {
+  position: absolute;
+  width: 22px;
+  height: 20px;
+  left: -22px;
+  top: 12px;
+  color: var(--paper);
+}
+.fallback-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+.fallback-card > div {
+  padding: 0.75rem 0.25rem 0.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.fallback-card strong {
+  font-size: 1rem;
+}
+.fallback-card span {
+  font-size: 0.65rem;
+}
+.id-hero-tools {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  border-top: 1px solid var(--rule);
+  padding-top: 1rem;
+  font-size: 0.6875rem;
+  color: var(--secondary-ink);
+}
+.id-hero-tools > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.id-hero-tools button {
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.id-hero-tools button:disabled {
+  text-decoration: none;
+}
+.id-hero-tools button:hover:not(:disabled) {
+  color: var(--blue);
+}
+.work-mark-slot > svg {
+  width: 100%;
+  height: 100%;
+  color: var(--blue);
+}
+@media (max-width: 1024px) and (min-width: 761px) {
+  .id-hero-layout {
+    grid-template-columns: 40% minmax(0, 1fr);
+  }
+  .id-hero-copy h1 {
+    font-size: 8vw;
+  }
+  .id-hero-copy p {
+    font-size: 0.9375rem;
+  }
+  .id-hero-art {
+    height: 34rem;
+  }
+  .id-card-stage {
+    width: 76%;
+    left: 19%;
+  }
+  .collage-project > span {
+    font-size: 0.6rem;
+  }
+}
+@media (max-width: 760px) {
+  .id-hero-layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(23rem, 1fr) auto;
+    padding-top: calc(var(--header-height) + 1.5rem);
+  }
+  .id-hero-copy {
+    padding: 0 0 1.5rem;
+  }
+  .id-hero-copy h1 {
+    font-size: clamp(3rem, 16vw, 5rem);
+  }
+  .id-hero-copy p {
+    margin-top: 1rem;
+    font-size: 0.875rem;
+  }
+  .id-hero-links {
+    margin-top: 1.25rem;
+    gap: 1.25rem;
+  }
+  .id-primary {
+    min-height: 44px;
+    padding: 0.65rem 1rem;
+  }
+  .id-hero-art {
+    height: clamp(23rem, 48svh, 32rem);
+    margin-inline: -0.5rem;
+  }
+  .id-card-stage {
+    width: 72%;
+    left: 23%;
+    top: -4%;
+  }
+  .collage-tani {
+    top: 5%;
+    width: 74%;
+  }
+  .collage-resolume {
+    left: 0;
+    width: 68%;
+    bottom: 2%;
+  }
+  .collage-blayu {
+    width: 40%;
+    right: 0;
+    bottom: 14%;
+  }
+  .collage-project {
+    padding: 0.3rem;
+  }
+  .collage-project > span {
+    font-size: 0.5625rem;
+  }
+  .id-hero-tools {
+    margin-top: 1rem;
+    font-size: 0.625rem;
+  }
+  .id-hero-tools > div {
+    gap: 1.25rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .collage-project {
+    transition: none;
+  }
+  .collage-project:hover {
+    transform: none;
+  }
+  .id-card-stage {
+    cursor: default;
+  }
+}
