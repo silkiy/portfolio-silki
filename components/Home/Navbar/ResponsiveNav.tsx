@@ -6,6 +6,7 @@ import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { WSMark } from "@/components/Portfolio/WSMark";
 
 const links = [
+  { label: "Home", href: "/#home" },
   { label: "About", href: "/#resume" },
   { label: "Work", href: "/#projects" },
   { label: "Journal", href: "/blog" },
