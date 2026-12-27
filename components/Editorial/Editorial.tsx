@@ -2,8 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { seoMetadata } from "@/data/seoMetadata";
 
-export const plainText = (text: string) => text.replaceAll("\u2014", ",");
+export const plainText = (text: string) => text.replace(/\s*\u2014\s*/g, ", ");
 
 type PageInfo = {
   title: string;
@@ -20,6 +21,8 @@ export function pageMetadata({
   image,
   date,
 }: PageInfo): Metadata {
+  title = seoMetadata[path]?.title || plainText(title);
+  description = seoMetadata[path]?.description || plainText(description);
   const url = `https://wildansilki.xyz${path}`;
   const images = [
     {
