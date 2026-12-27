@@ -6,6 +6,7 @@ import {
   useEffect,
   useMemo,
   useRef,
+  useState,
   type MutableRefObject,
 } from "react";
 import {
@@ -18,15 +19,15 @@ import {
   Float32BufferAttribute,
   Group,
   MathUtils,
-  PMREMGenerator,
   RepeatWrapping,
   Shape,
   ShapeGeometry,
   SRGBColorSpace,
   TextureLoader,
   Vector3,
+  type Texture,
 } from "three";
-import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+import { loadRoomEnvironment } from "./roomEnvironment";
 
 export type CardInput = {
   x: number;
@@ -224,13 +225,11 @@ function Card({ input, requestRender, paused, onReady, onFailure }: Props) {
   }, []);
   const group = useRef<Group>(null);
   const visible = useRef(true);
-  const { gl, scene, invalidate, viewport } = useThree();
+  const initialized = useRef(false);
+  const { gl, scene, camera, invalidate, viewport } = useThree();
 
   useEffect(() => {
-    const room = new RoomEnvironment(),
-      generator = new PMREMGenerator(gl),
-      environment = generator.fromScene(room, 0.04);
-    scene.environment = environment.texture;
+    let active = true;
     requestRender.current = invalidate;
     const observer = new IntersectionObserver(([entry]) => {
       visible.current = entry.isIntersecting;
@@ -246,19 +245,25 @@ function Card({ input, requestRender, paused, onReady, onFailure }: Props) {
     };
     document.addEventListener("visibilitychange", visibility);
     gl.domElement.addEventListener("webglcontextlost", loss);
-    onReady();
-    invalidate();
+    void gl
+      .compileAsync(scene, camera)
+      .then(() => {
+        if (!active) return;
+        if (group.current) group.current.visible = true;
+        onReady();
+        invalidate();
+      })
+      .catch(() => {
+        if (active) onFailure();
+      });
     return () => {
+      active = false;
       observer.disconnect();
       document.removeEventListener("visibilitychange", visibility);
       gl.domElement.removeEventListener("webglcontextlost", loss);
       requestRender.current = null;
-      scene.environment = null;
-      environment.dispose();
-      generator.dispose();
-      room.dispose();
     };
-  }, [gl, scene, invalidate, requestRender, onReady, onFailure]);
+  }, [gl, scene, camera, invalidate, requestRender, onReady, onFailure]);
   useEffect(
     () => () => {
       face.dispose();
@@ -276,6 +281,10 @@ function Card({ input, requestRender, paused, onReady, onFailure }: Props) {
     const target = input.current;
     const scale = Math.min(viewport.width / 3.9, viewport.height / 6.2);
     group.current.scale.setScalar(scale);
+    if (!initialized.current) {
+      group.current.position.y = -0.5 * scale;
+      initialized.current = true;
+    }
     if (target.snap) {
       group.current.position.set(0, -0.5 * scale, 0);
       group.current.rotation.set(0.04, -0.16, -0.12);
@@ -320,9 +329,9 @@ function Card({ input, requestRender, paused, onReady, onFailure }: Props) {
   });
 
   return (
-    <group ref={group} rotation={[0.04, -0.16, -0.12]}>
+    <group ref={group} visible={false} rotation={[0.04, -0.16, -0.12]}>
       <mesh geometry={geometries.body}>
-        <meshPhysicalMaterial
+        <meshStandardMaterial
           color="#11151b"
           roughness={0.48}
           metalness={0.12}
@@ -360,6 +369,29 @@ function Card({ input, requestRender, paused, onReady, onFailure }: Props) {
 }
 
 export default function IdCardScene(props: Props) {
+  const [environment, setEnvironment] = useState<Texture | null>(null);
+  const onFailure = props.onFailure;
+  useEffect(() => {
+    const controller = new AbortController();
+    let lighting: Texture | undefined;
+    void loadRoomEnvironment(controller.signal)
+      .then((texture) => {
+        if (controller.signal.aborted) {
+          texture.dispose();
+          return;
+        }
+        lighting = texture;
+        setEnvironment(texture);
+      })
+      .catch(() => {
+        if (!controller.signal.aborted) onFailure();
+      });
+    return () => {
+      controller.abort();
+      lighting?.dispose();
+    };
+  }, [onFailure]);
+  if (!environment) return null;
   return (
     <Canvas
       aria-hidden="true"
@@ -367,9 +399,11 @@ export default function IdCardScene(props: Props) {
       dpr={[1, 1.5]}
       camera={{ position: [0, 0, 10], fov: 40 }}
       gl={{ alpha: true, antialias: true, powerPreference: "low-power" }}
-      onCreated={({ gl }) => {
+      onCreated={({ gl, scene }) => {
+        scene.environment = environment;
         gl.setClearColor(0, 0);
         gl.toneMapping = ACESFilmicToneMapping;
+        gl.debug.checkShaderErrors = process.env.NODE_ENV !== "production";
       }}
     >
       <ambientLight intensity={0.8} />
