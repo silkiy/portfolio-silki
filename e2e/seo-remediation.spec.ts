@@ -4,6 +4,44 @@ import { experienceData } from "../data/experienceData";
 import { achievementsData } from "../data/achievementsData";
 import { blogData } from "../data/blogData";
 
+test("sitemap core fields precede image extensions in protocol order", async ({
+  request,
+  page,
+}) => {
+  const response = await request.get("/sitemap.xml");
+  expect(response.status()).toBe(200);
+  const result = await page.evaluate(
+    (source) => {
+      const document = new DOMParser().parseFromString(
+        source,
+        "application/xml",
+      );
+      const namespace = "http://www.sitemaps.org/schemas/sitemap/0.9";
+      const invalid = [
+        ...document.getElementsByTagNameNS(namespace, "url"),
+      ].flatMap((url) => {
+        let extensionSeen = false;
+        return [...url.children]
+          .filter((child) => {
+            if (child.namespaceURI !== namespace) {
+              extensionSeen = true;
+              return false;
+            }
+            return extensionSeen;
+          })
+          .map((child) => child.localName);
+      });
+      return {
+        invalid,
+        parseErrors: document.getElementsByTagName("parsererror").length,
+      };
+    },
+    await response.text(),
+  );
+  expect(result.parseErrors).toBe(0);
+  expect(result.invalid).toEqual([]);
+});
+
 test("a failed lighting asset retains the readable portrait fallback", async ({
   page,
 }) => {
