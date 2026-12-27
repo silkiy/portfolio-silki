@@ -137,29 +137,27 @@ export default function SignatureHero({ children }: { children: ReactNode }) {
               />
               <span>Tani Cerdas</span>
             </figure>
-            <figure className="collage-project collage-resolume">
+            <figure className="collage-project collage-maypi">
               <Image
-                src="/images/project-resolume-beat-mosaic.png"
-                alt="BeatMosaic original and shuffled visual output"
-                width={720}
-                height={323}
-                sizes="(max-width: 760px) 65vw, 30vw"
+                src="/images/project-maypi-platform-meter-analysis.jpeg"
+                alt="MaYPI Platform water management website"
+                width={1600}
+                height={1000}
+                sizes="(max-width: 760px) 65vw, 38vw"
                 loading="eager"
               />
-              <span>Resolume FFGL</span>
+              <span>MaYPI Platform</span>
             </figure>
-            <figure className="collage-project collage-blayu">
-              <div className="collage-blayu-crop">
-                <Image
-                  src="/images/project-blayu-mobile-flutter-tracking.png"
-                  alt="Blayu football academy mobile app screens"
-                  width={2560}
-                  height={1600}
-                  sizes="(max-width: 760px) 130vw, 60vw"
-                  loading="eager"
-                />
-              </div>
-              <span>Blayu Mobile</span>
+            <figure className="collage-project collage-mit">
+              <Image
+                src="/images/project-mit-profiling-backend-api.png"
+                alt="MIT Profiling job listings interface"
+                width={2560}
+                height={1600}
+                sizes="(max-width: 760px) 55vw, 34vw"
+                loading="eager"
+              />
+              <span>MIT Profiling</span>
             </figure>
             <div
               className={`id-card-stage ${dragging ? "is-dragging" : ""}`}
