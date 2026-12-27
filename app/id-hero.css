@@ -98,32 +98,22 @@
   transform: rotate(-7deg);
   z-index: 1;
 }
-.collage-resolume {
+.collage-maypi {
   width: 71%;
   bottom: 3%;
   left: -4%;
   transform: rotate(-8deg);
   z-index: 3;
 }
-.collage-blayu {
-  width: 40%;
-  right: -2%;
-  bottom: 15%;
+.collage-mit {
+  width: 62%;
+  right: -4%;
+  top: 31%;
   transform: rotate(6deg);
   z-index: 2;
 }
-.collage-blayu-crop {
-  position: relative;
-  aspect-ratio: 430 / 520;
-  overflow: hidden;
-  background: #fff;
-}
-.collage-blayu-crop img {
-  position: absolute;
-  max-width: none;
-  width: 595.35%;
-  top: -142.69%;
-  left: -131.4%;
+.collage-mit > span {
+  text-align: right;
 }
 .id-card-stage {
   position: absolute;
@@ -298,15 +288,15 @@
     top: 5%;
     width: 74%;
   }
-  .collage-resolume {
+  .collage-maypi {
     left: 0;
     width: 68%;
     bottom: 2%;
   }
-  .collage-blayu {
-    width: 40%;
+  .collage-mit {
+    width: 60%;
     right: 0;
-    bottom: 14%;
+    top: 32%;
   }
   .collage-project {
     padding: 0.3rem;
