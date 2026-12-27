@@ -36,7 +36,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/"],
       },
     ],
-    sitemap: "https://wildansilki.xyz/sitemap.xml",
+    sitemap: "https://wildansilki.xyz/sitemap.txt",
     host: "https://wildansilki.xyz",
   };
 }
