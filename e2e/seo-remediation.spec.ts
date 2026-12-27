@@ -33,6 +33,10 @@ test("text sitemap lists the same unique URLs as XML without markup", async ({
   expect(new Set(urls).size).toBe(urls.length);
   for (const url of urls)
     expect(url).toMatch(/^https:\/\/wildansilki\.xyz(?:\/[^\s<>]*)?$/);
+  const robots = await request.get("/robots.txt");
+  expect(await robots.text()).toContain(
+    "Sitemap: https://wildansilki.xyz/sitemap.txt",
+  );
 });
 
 test("sitemap core fields precede image extensions in protocol order", async ({
