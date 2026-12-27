@@ -47,13 +47,28 @@ export default function Profile() {
               <span>about me.</span>
             </h2>
             <p>
-              I’m Wildan, a software engineer based in Indonesia. My work moves
-              between backend systems, smart contracts, mobile apps, and
-              creative tools.
+              I’m Wildan, a software engineer based in Indonesia. I enjoy
+              working across backend systems, web platforms, and mobile apps,
+              turning everyday workflows into software people can use.
             </p>
             <p>
-              This space brings together my engineering work and creative
-              experiments, from smart contracts to tools for live visuals.
+              My work includes agricultural data tools for Tani Cerdas, water
+              management features for MaYPI Platform, and backend APIs for MIT
+              Profiling during my internship at Merkle Innovation. I’ve also
+              built Flutter apps for attendance, face recognition, and football
+              academy management.
+            </p>
+            <p>
+              Beyond web and mobile, I’ve explored Ethereum smart contracts,
+              token and NFT projects, and C++ and OpenGL plugins for Resolume.
+              I’ve also tried 3D modelling, game development, AI tools, and
+              low-code workflows, learning by building small experiments.
+            </p>
+            <p>
+              Alongside development, I’ve taken part in technology research
+              through HMSI UISI and capital-market research and educational
+              activities at GIBEI. These experiences connect my interests in
+              building software, working with data, and sharing what I learn.
             </p>
             <div className="cv-links">
               <span>My résumé</span>
