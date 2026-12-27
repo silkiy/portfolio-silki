@@ -1,0 +1,173 @@
+{
+  "checkedAt": "2026-12-27T04:29:27.334Z",
+  "source": "Google Search Console URL Inspection, authenticated owner property https://wildansilki.xyz/",
+  "checked": 26,
+  "indexed": 9,
+  "notIndexed": 17,
+  "requestsAccepted": 7,
+  "notes": [
+    "Status diperiksa satu per satu melalui URL Inspection, bukan disimpulkan dari pencarian site:.",
+    "Permintaan baru hanya untuk halaman prioritas yang belum terindeks. Tiga proyek hero yang sebelumnya diajukan kini terindeks dan tidak diajukan ulang.",
+    "Pengajuan diterima berarti masuk antrean crawl prioritas, bukan jaminan atau konfirmasi pengindeksan.",
+    "Status Ditemukan dan URL tidak dikenali dapat berubah selama pemrosesan Google. Tabel memakai pengamatan terakhir untuk URL yang dibuka ulang saat pengajuan.",
+    "Dua berkas llms tidak diprioritaskan untuk hasil pencarian manusia. Halaman pendukung lain tetap dapat ditemukan melalui sitemap dan tautan internal."
+  ],
+  "urls": [
+    {
+      "url": "https://wildansilki.xyz/",
+      "indexed": true,
+      "reason": "Terindeks",
+      "indexRequest": "Tidak diajukan ulang; sudah terindeks"
+    },
+    {
+      "url": "https://wildansilki.xyz/blog",
+      "indexed": true,
+      "reason": "Terindeks",
+      "indexRequest": "Tidak diajukan ulang; sudah terindeks"
+    },
+    {
+      "url": "https://wildansilki.xyz/llms.txt",
+      "indexed": false,
+      "reason": "URL tidak dikenali oleh Google",
+      "indexRequest": "Tidak diajukan manual pada sesi ini"
+    },
+    {
+      "url": "https://wildansilki.xyz/llms-full.txt",
+      "indexed": false,
+      "reason": "Ditemukan, saat ini tidak diindeks",
+      "indexRequest": "Tidak diajukan manual pada sesi ini"
+    },
+    {
+      "url": "https://wildansilki.xyz/projects/absensi-rsd",
+      "indexed": true,
+      "reason": "Terindeks",
+      "indexRequest": "Tidak diajukan ulang; sudah terindeks"
+    },
+    {
+      "url": "https://wildansilki.xyz/projects/token-vendor",
+      "indexed": true,
+      "reason": "Terindeks",
+      "indexRequest": "Tidak diajukan ulang; sudah terindeks"
+    },
+    {
+      "url": "https://wildansilki.xyz/projects/mit-profiling",
+      "indexed": true,
+      "reason": "Terindeks",
+      "indexRequest": "Tidak diajukan ulang; sudah terindeks"
+    },
+    {
+      "url": "https://wildansilki.xyz/projects/blayu-mobile",
+      "indexed": false,
+      "reason": "Ditemukan, saat ini tidak diindeks",
+      "indexRequest": "Diterima Google; antrean crawl prioritas"
+    },
+    {
+      "url": "https://wildansilki.xyz/projects/simple-nft",
+      "indexed": false,
+      "reason": "Ditemukan, saat ini tidak diindeks",
+      "indexRequest": "Diterima Google; antrean crawl prioritas"
+    },
+    {
+      "url": "https://wildansilki.xyz/projects/maypi-platform",
+      "indexed": true,
+      "reason": "Terindeks",
+      "indexRequest": "Tidak diajukan ulang; sudah terindeks"
+    },
+    {
+      "url": "https://wildansilki.xyz/projects/tani-cerdas",
+      "indexed": true,
+      "reason": "Terindeks",
+      "indexRequest": "Tidak diajukan ulang; sudah terindeks"
+    },
+    {
+      "url": "https://wildansilki.xyz/projects/resolume-ffgl-plugins",
+      "indexed": false,
+      "reason": "Ditemukan, saat ini tidak diindeks",
+      "indexRequest": "Diterima Google; antrean crawl prioritas"
+    },
+    {
+      "url": "https://wildansilki.xyz/experience/gibei-head-of-strategy",
+      "indexed": false,
+      "reason": "Ditemukan, saat ini tidak diindeks",
+      "indexRequest": "Tidak diajukan manual pada sesi ini"
+    },
+    {
+      "url": "https://wildansilki.xyz/experience/galeri-investasi-bei-uisi",
+      "indexed": false,
+      "reason": "URL tidak dikenali oleh Google",
+      "indexRequest": "Tidak diajukan manual pada sesi ini"
+    },
+    {
+      "url": "https://wildansilki.xyz/experience/hmsi-uisi-ristek",
+      "indexed": false,
+      "reason": "Ditemukan, saat ini tidak diindeks",
+      "indexRequest": "Tidak diajukan manual pada sesi ini"
+    },
+    {
+      "url": "https://wildansilki.xyz/experience/merkle-innovation",
+      "indexed": false,
+      "reason": "Ditemukan, saat ini tidak diindeks",
+      "indexRequest": "Diterima Google; antrean crawl prioritas"
+    },
+    {
+      "url": "https://wildansilki.xyz/achievements/code-olympiad-2023",
+      "indexed": false,
+      "reason": "Ditemukan, saat ini tidak diindeks",
+      "indexRequest": "Diterima Google; antrean crawl prioritas"
+    },
+    {
+      "url": "https://wildansilki.xyz/achievements/provincial-recognition",
+      "indexed": false,
+      "reason": "URL tidak dikenali oleh Google",
+      "indexRequest": "Tidak diajukan manual pada sesi ini"
+    },
+    {
+      "url": "https://wildansilki.xyz/achievements/outstanding-graduate",
+      "indexed": false,
+      "reason": "Ditemukan, saat ini tidak diindeks",
+      "indexRequest": "Tidak diajukan manual pada sesi ini"
+    },
+    {
+      "url": "https://wildansilki.xyz/achievements/executive-presentation",
+      "indexed": false,
+      "reason": "Ditemukan, saat ini tidak diindeks",
+      "indexRequest": "Tidak diajukan manual pada sesi ini"
+    },
+    {
+      "url": "https://wildansilki.xyz/achievements/virtual-trading-competition-2026",
+      "indexed": false,
+      "reason": "URL tidak dikenali oleh Google",
+      "indexRequest": "Tidak diajukan manual pada sesi ini"
+    },
+    {
+      "url": "https://wildansilki.xyz/blog/solidity-smart-contract-security",
+      "indexed": false,
+      "reason": "Ditemukan, saat ini tidak diindeks",
+      "indexRequest": "Diterima Google; antrean crawl prioritas"
+    },
+    {
+      "url": "https://wildansilki.xyz/blog/algorithmic-trading-risk-management",
+      "indexed": false,
+      "reason": "URL tidak dikenali oleh Google",
+      "indexRequest": "Tidak diajukan manual pada sesi ini"
+    },
+    {
+      "url": "https://wildansilki.xyz/blog/flutter-biometric-face-recognition",
+      "indexed": false,
+      "reason": "Ditemukan, saat ini tidak diindeks",
+      "indexRequest": "Diterima Google; antrean crawl prioritas"
+    },
+    {
+      "url": "https://wildansilki.xyz/blog/hyper-gemma-ai-trader",
+      "indexed": true,
+      "reason": "Terindeks",
+      "indexRequest": "Tidak diajukan ulang; sudah terindeks"
+    },
+    {
+      "url": "https://wildansilki.xyz/blog/tradingview-pine-script-quant-research",
+      "indexed": true,
+      "reason": "Terindeks",
+      "indexRequest": "Tidak diajukan ulang; sudah terindeks"
+    }
+  ]
+}
