@@ -10,8 +10,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const projectUrls: MetadataRoute.Sitemap = Object.keys(projectsData).map(
     (slug) => ({
       url: `${siteUrl}/projects/${slug}`,
-      changeFrequency: "monthly" as const,
-      priority: 0.85,
       images: [`${siteUrl}${projectsData[slug].heroImage}`],
     }),
   );
@@ -19,8 +17,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const experienceUrls: MetadataRoute.Sitemap = Object.keys(experienceData).map(
     (slug) => ({
       url: `${siteUrl}/experience/${slug}`,
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
       images: [`${siteUrl}/images/wildan-silki-profile.jpeg`],
     }),
   );
@@ -29,15 +25,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     achievementsData,
   ).map((slug) => ({
     url: `${siteUrl}/achievements/${slug}`,
-    changeFrequency: "monthly" as const,
-    priority: 0.85,
     images: [`${siteUrl}${achievementsData[slug].image}`],
   }));
 
   const blogUrls: MetadataRoute.Sitemap = Object.keys(blogData).map((slug) => ({
     url: `${siteUrl}/blog/${slug}`,
-    changeFrequency: "weekly" as const,
-    priority: 0.9,
     images: [
       `${siteUrl}/logo/wildan-silki-software-engineer-logo.png`,
       `${siteUrl}/images/wildan-silki-profile.jpeg`,
@@ -47,8 +39,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: siteUrl,
-      changeFrequency: "weekly",
-      priority: 1.0,
       images: [
         `${siteUrl}/images/wildan-silki-profile.jpeg`,
         `${siteUrl}/logo/wildan-silki-software-engineer-logo.png`,
@@ -56,19 +46,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${siteUrl}/blog`,
-      changeFrequency: "weekly",
-      priority: 0.9,
       images: [`${siteUrl}/logo/wildan-silki-software-engineer-logo.png`],
     },
     {
       url: `${siteUrl}/llms.txt`,
-      changeFrequency: "weekly",
-      priority: 0.8,
     },
     {
       url: `${siteUrl}/llms-full.txt`,
-      changeFrequency: "weekly",
-      priority: 0.8,
     },
     ...projectUrls,
     ...experienceUrls,
