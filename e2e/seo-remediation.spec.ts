@@ -4,6 +4,37 @@ import { experienceData } from "../data/experienceData";
 import { achievementsData } from "../data/achievementsData";
 import { blogData } from "../data/blogData";
 
+test("text sitemap lists the same unique URLs as XML without markup", async ({
+  request,
+  page,
+}) => {
+  const textResponse = await request.get("/sitemap.txt");
+  expect(textResponse.status()).toBe(200);
+  expect(textResponse.headers()["content-type"]).toContain("text/plain");
+  const text = await textResponse.text();
+  const urls = text.trim().split(/\r?\n/);
+  const xmlResponse = await request.get("/sitemap.xml");
+  const xmlUrls = await page.evaluate(
+    (source) => {
+      const document = new DOMParser().parseFromString(
+        source,
+        "application/xml",
+      );
+      return [
+        ...document.getElementsByTagNameNS(
+          "http://www.sitemaps.org/schemas/sitemap/0.9",
+          "loc",
+        ),
+      ].map((loc) => loc.textContent);
+    },
+    await xmlResponse.text(),
+  );
+  expect(urls).toEqual(xmlUrls);
+  expect(new Set(urls).size).toBe(urls.length);
+  for (const url of urls)
+    expect(url).toMatch(/^https:\/\/wildansilki\.xyz(?:\/[^\s<>]*)?$/);
+});
+
 test("sitemap core fields precede image extensions in protocol order", async ({
   request,
   page,
