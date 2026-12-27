@@ -1,0 +1,29 @@
+# SEO and startup remediation
+
+## Accepted scope
+
+Apply the preceding audit: resubmit the public sitemap and inspect/request indexing for priority pages in the owner's Search Console; consolidate WWW with permanent redirects; stop generating fabricated sitemap modification times; shorten page metadata; scope structured data to the relevant routes without invented free offers; measure and reduce startup JavaScript work while preserving the approved WS portrait-card composition and full 3D interaction.
+
+Keep existing URLs, source content and identity. Do not invent publication/update dates, performance outcomes or project prices. Retain the one-file-per-commit workflow, push verified changes to the existing GitHub production branch, verify Vercel and the public website, then perform Search Console submissions. Google processing is asynchronous and submissions cannot guarantee indexing.
+
+## Verification plan
+
+Record the existing startup profile/Lighthouse baseline before optimizing. Prove metadata/schema, sitemap and WWW redirect regressions before implementation, then run lint, TypeScript, production build and the browser suite. Compare startup measurements under the same local mobile lab conditions, review desktop/mobile captures, and verify card drag, touch, keyboard, pause/reset and static fallbacks. Recheck canonical redirects, sitemap and SEO on the deployed site before Search Console submission.
+
+Unknown last-modification times will be omitted rather than approximated. Existing project/blog bodies and unsupported numeric outcome claims are not re-authored as part of metadata work; they need the owner's actual evidence for a later content review.
+
+## Rollback
+
+The previous production source is commit `84a57c111f58d9f59638cca7843f2876a20d30b8`. Changes are scoped to presentation/runtime startup, SEO metadata and routing; no database migration is involved. If public routes or the card fail after deploy, revert the new source commits and redeploy the prior verified revision. Search Console submissions do not remove or replace indexed content.
+
+## Implementation and local measurements
+
+WWW requests receive a permanent 308 redirect with their path/query preserved. The sitemap retains its existing URLs and omits unknown modification dates. All 22 content routes now use individually written titles/descriptions. The 75/180-character test budgets are editorial checks, not Google limits. ProfilePage appears only on the homepage; global application offers with an unsupported zero price were removed. Existing detail-page CreativeWork and BlogPosting schemas remain.
+
+Startup profiling identified synchronous shader diagnostics and runtime environment-map generation as expensive work. Production skips shader diagnostics, warms shaders asynchronously before showing the card, shares standard-material shaders and starts the card in its resting position. Geometry, interaction, lighting arrangement and the HTML fallback remain. A prefiltered room-lighting map replaces per-visit generation; it is about 94 KB, encoded as logarithmically quantized grayscale HDR values with six cube faces and six mip levels. This is a compact approximation of the original procedural lighting, not a lossless asset.
+
+Regenerate the map after relevant Three.js or lighting changes with `node tools/bake-room.mjs`. Install the project's Playwright Chromium first, or set `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` to an installed Chromium executable. The script serves local Three.js files on loopback port 4319, writes the versioned asset in `public/3d` and an ignored measurement record in `artifacts/redesign/seo-audit`. Keep the versioned asset URL and loader in sync when changing its format.
+
+Lighthouse 13.9.1 mobile simulations against the same local production server recorded TBT falling from 6,112 ms to 1,876 ms (about 69%). Overall performance stayed 70; LCP changed from 1.52 s to 2.49 s, CLS stayed zero and SEO stayed 100. These individual lab runs are noisy and do not establish real-user Core Web Vitals or a ranking improvement. The final run still has startup work worth optimizing; do not describe performance as fully solved. Reports are ignored local artifacts under `artifacts/redesign/seo-audit`.
+
+Lint, TypeScript and the production build passed. The browser suite covers metadata for every content route, canonical redirects, sitemap/schema scope, lighting-load failure, real WebGL drag/keyboard/pause/reset, touch scrolling, navigation and accessibility. Public deployment checks and Search Console submissions are recorded separately after publication; Google must still process any accepted requests.
