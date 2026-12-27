@@ -514,46 +514,38 @@ const jsonLd = {
         {
           "@type": "SiteNavigationElement",
           position: 1,
-          name: "Projects",
+          name: "Home",
           description:
-            "Featured software engineering case studies, full-stack applications, and blockchain solutions.",
-          url: "https://wildansilki.xyz/#projects",
+            "Wildan Silki’s introduction and selected project showcase.",
+          url: "https://wildansilki.xyz/#home",
         },
         {
           "@type": "SiteNavigationElement",
           position: 2,
-          name: "Technical Blog",
+          name: "About",
           description:
-            "In-depth engineering journals, smart contract security patterns, and quantitative systems engineering.",
-          url: "https://wildansilki.xyz/blog",
-        },
-        {
-          "@type": "SiteNavigationElement",
-          position: 3,
-          name: "Experience",
-          description:
-            "Professional engineering background, strategy leadership and capital market research at Galeri Investasi BEI UISI (GIBEI), and software roles.",
-          url: "https://wildansilki.xyz/#experience",
-        },
-        {
-          "@type": "SiteNavigationElement",
-          position: 4,
-          name: "Achievements",
-          description:
-            "International code olympiad awards, provincial honors by East Java Governor, and recognized credentials.",
-          url: "https://wildansilki.xyz/#achievements",
-        },
-        {
-          "@type": "SiteNavigationElement",
-          position: 5,
-          name: "Resume & Education",
-          description:
-            "Academic background, certified technical competencies, and full-stack skill matrix.",
+            "Software projects, professional experience, experiments, and credentials.",
           url: "https://wildansilki.xyz/#resume",
         },
         {
           "@type": "SiteNavigationElement",
-          position: 6,
+          position: 3,
+          name: "Work",
+          description:
+            "Selected software engineering case studies and project archive.",
+          url: "https://wildansilki.xyz/#projects",
+        },
+        {
+          "@type": "SiteNavigationElement",
+          position: 4,
+          name: "Journal",
+          description:
+            "Engineering notes, software experiments, and research articles.",
+          url: "https://wildansilki.xyz/blog",
+        },
+        {
+          "@type": "SiteNavigationElement",
+          position: 5,
           name: "Contact",
           description:
             "Contact Wildan Silki for project collaborations, software consulting, and remote engineering worldwide.",
