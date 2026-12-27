@@ -30,6 +30,7 @@ Build memakai `next/font` untuk menyimpan font secara lokal. Proses build pertam
 - `docs/redesign-spec.md`: lingkup serta kriteria penerimaan.
 - `docs/id-card-hero.md`: implementasi dan verifikasi hero kartu ID yang aktif.
 - `docs/source-cleanup.md`: lingkup dan verifikasi pembersihan source.
+- `docs/home-content-seo.md`: showcase hero, ringkasan About, navigasi Home, dan pemeriksaan SEO.
 - `docs/integrated-signature-verification.md`: hasil verifikasi revisi monogram sebelumnya.
 - `docs/scroll-redesign.md`: arsip arah revisi monogram, galeri serta navigasi.
 - `docs/visual-revision-verification.md`: catatan revisi sebelumnya yang sudah digantikan.
