@@ -1,0 +1,62 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "app/id-hero.css"
+        ],
+        "createdAt": "2026-12-28T14:12:50.169Z",
+        "reason": "Assistant review: the blue left stripe identifies the WS ID badge in the user-approved hero documented in DESIGN.md; it is intentional badge construction, not a generic panel accent."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/home.html"
+        ],
+        "createdAt": "2026-12-28T14:12:50.422Z",
+        "reason": "Assistant review: this archived SEO crawl fixture references an external Next.js stylesheet that is absent from the snapshot folder; detect reports the missing stylesheet and incorrectly assigns every heading 16px. Live heading sizes are defined in app CSS."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/blog_tradingview-pine-script-quant-research.html"
+        ],
+        "createdAt": "2026-12-28T14:12:50.675Z",
+        "reason": "Assistant review: this archived SEO crawl fixture references an external Next.js stylesheet that is absent from the snapshot folder; detect reports the missing stylesheet and incorrectly assigns every heading 16px. Live heading sizes are defined in app CSS."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/blog_hyper-gemma-ai-trader.html"
+        ],
+        "createdAt": "2026-12-28T14:12:50.933Z",
+        "reason": "Assistant review: this archived SEO crawl fixture references an external Next.js stylesheet that is absent from the snapshot folder; detect reports the missing stylesheet and incorrectly assigns every heading 16px. Live heading sizes are defined in app CSS."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/blog_algorithmic-trading-risk-management.html"
+        ],
+        "createdAt": "2026-12-28T14:12:51.204Z",
+        "reason": "Assistant review: this archived SEO crawl fixture references an external Next.js stylesheet that is absent from the snapshot folder; detect reports the missing stylesheet and incorrectly assigns every heading 16px. Live heading sizes are defined in app CSS."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/blog_flutter-biometric-face-recognition.html"
+        ],
+        "createdAt": "2026-12-28T14:12:51.449Z",
+        "reason": "Assistant review: this archived SEO crawl fixture references an external Next.js stylesheet that is absent from the snapshot folder; detect reports the missing stylesheet and incorrectly assigns every heading 16px. Live heading sizes are defined in app CSS."
+      }
+    ]
+  }
+}
