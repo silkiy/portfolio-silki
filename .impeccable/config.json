@@ -56,6 +56,186 @@
         ],
         "createdAt": "2026-12-28T14:12:51.449Z",
         "reason": "Assistant review: this archived SEO crawl fixture references an external Next.js stylesheet that is absent from the snapshot folder; detect reports the missing stylesheet and incorrectly assigns every heading 16px. Live heading sizes are defined in app CSS."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/achievements_virtual-trading-competition-2026.html"
+        ],
+        "createdAt": "2026-12-28T14:19:25.579Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/blog_solidity-smart-contract-security.html"
+        ],
+        "createdAt": "2026-12-28T14:19:25.823Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/achievements_outstanding-graduate.html"
+        ],
+        "createdAt": "2026-12-28T14:19:26.088Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/achievements_executive-presentation.html"
+        ],
+        "createdAt": "2026-12-28T14:19:26.356Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/achievements_provincial-recognition.html"
+        ],
+        "createdAt": "2026-12-28T14:19:26.602Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/achievements_code-olympiad-2023.html"
+        ],
+        "createdAt": "2026-12-28T14:19:26.850Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/experience_merkle-innovation.html"
+        ],
+        "createdAt": "2026-12-28T14:19:27.122Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/experience_galeri-investasi-bei-uisi.html"
+        ],
+        "createdAt": "2026-12-28T14:19:27.373Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/experience_hmsi-uisi-ristek.html"
+        ],
+        "createdAt": "2026-12-28T14:19:27.639Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/experience_gibei-head-of-strategy.html"
+        ],
+        "createdAt": "2026-12-28T14:19:27.905Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/projects_resolume-ffgl-plugins.html"
+        ],
+        "createdAt": "2026-12-28T14:19:28.151Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/projects_simple-nft.html"
+        ],
+        "createdAt": "2026-12-28T14:19:28.404Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/projects_blayu-mobile.html"
+        ],
+        "createdAt": "2026-12-28T14:19:28.664Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/projects_tani-cerdas.html"
+        ],
+        "createdAt": "2026-12-28T14:19:28.905Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/projects_maypi-platform.html"
+        ],
+        "createdAt": "2026-12-28T14:19:29.159Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/projects_token-vendor.html"
+        ],
+        "createdAt": "2026-12-28T14:19:29.423Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/projects_absensi-rsd.html"
+        ],
+        "createdAt": "2026-12-28T14:19:29.671Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/projects_mit-profiling.html"
+        ],
+        "createdAt": "2026-12-28T14:19:29.940Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/blog.html"
+        ],
+        "createdAt": "2026-12-28T14:19:30.183Z",
+        "reason": "Assistant review: archived SEO crawl fixture with its linked Next.js stylesheet absent from the snapshot folder; the detector reports missing CSS and incorrectly assigns 16px to all heading roles. Preserve original audit evidence."
+      },
+      {
+        "rule": "marketing-buzzword",
+        "value": "*",
+        "files": [
+          "artifacts/redesign/seo-audit/experience_hmsi-uisi-ristek.html"
+        ],
+        "createdAt": "2026-12-28T14:19:30.425Z",
+        "reason": "Assistant review: this archived SEO crawl fixture preserves pre-existing role-description wording, including cutting-edge, as audit evidence. It is not current editable product copy; rewriting the snapshot would corrupt the recorded response."
       }
     ]
   }
