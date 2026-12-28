@@ -133,6 +133,30 @@
 .id-card-stage[data-paused="true"] {
   cursor: default;
 }
+.id-card-stage:focus {
+  outline: none;
+}
+.id-card-focus-hint {
+  display: none;
+  position: absolute;
+  z-index: 1;
+  bottom: 0.75rem;
+  inset-inline: 1rem;
+  width: fit-content;
+  max-width: calc(100% - 2rem);
+  margin-inline: auto;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--blue);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 0.6875rem;
+  line-height: 1.5;
+  text-align: center;
+  pointer-events: none;
+}
+.id-card-stage[data-keyboard-focus="true"]:focus > .id-card-focus-hint {
+  display: block;
+}
 .id-card-stage canvas {
   filter: drop-shadow(0 14px 12px #20232040);
 }
