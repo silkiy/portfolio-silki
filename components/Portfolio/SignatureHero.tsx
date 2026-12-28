@@ -49,6 +49,7 @@ export default function SignatureHero({ children }: { children: ReactNode }) {
   const [failed, setFailed] = useState(false);
   const [paused, setPaused] = useState(false);
   const [dragging, setDragging] = useState(false);
+  const [keyboardFocus, setKeyboardFocus] = useState(false);
   const input = useRef<CardInput>({
     x: 0,
     y: 0,
@@ -164,9 +165,16 @@ export default function SignatureHero({ children }: { children: ReactNode }) {
               role="group"
               aria-label={canRender ? "Interactive WS ID card" : "WS ID card"}
               data-paused={paused || !canRender}
+              data-keyboard-focus={keyboardFocus}
               aria-describedby="id-card-help"
               tabIndex={canRender ? 0 : undefined}
+              onFocus={(event) =>
+                setKeyboardFocus(event.currentTarget.matches(":focus-visible"))
+              }
+              onBlur={() => setKeyboardFocus(false)}
               onPointerDown={(event) => {
+                // Clicking an already focused region can retain :focus-visible.
+                setKeyboardFocus(false);
                 if (
                   !canRender ||
                   paused ||
@@ -216,6 +224,7 @@ export default function SignatureHero({ children }: { children: ReactNode }) {
                 if (!input.current.dragging && !paused) reset();
               }}
               onKeyDown={(event) => {
+                setKeyboardFocus(true);
                 if (!canRender || paused) return;
                 const change = 0.14;
                 switch (event.key) {
@@ -285,6 +294,9 @@ export default function SignatureHero({ children }: { children: ReactNode }) {
                   />
                 </SceneBoundary>
               )}
+              <span className="id-card-focus-hint" aria-hidden="true">
+                Arrow keys: rotate · Home: reset
+              </span>
             </div>
           </div>
           <div className="id-hero-tools">
